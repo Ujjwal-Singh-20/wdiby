@@ -1,0 +1,31 @@
+[
+  {
+    "id": "daily-digest-flow",
+    "config": {
+      "steps\\workspace-config-save.step.ts": {
+        "x": 535,
+        "y": 334
+      },
+      "steps\\track-error-api.step.ts": {
+        "x": 35,
+        "y": 151
+      },
+      "steps\\save-workspace-config.step.ts": {
+        "x": 7,
+        "y": 302
+      },
+      "steps\\manual-digest-api.step.ts": {
+        "x": 24,
+        "y": 536
+      },
+      "steps\\format-dev-digests.step.ts": {
+        "x": 289,
+        "y": 453
+      },
+      "steps\\digest-preview-api.step.ts": {
+        "x": 22,
+        "y": 687
+      }
+    }
+  }
+]
